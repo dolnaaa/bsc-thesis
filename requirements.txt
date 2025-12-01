@@ -1,0 +1,30 @@
+# jupyter
+ipython
+ipykernel
+jupyter
+notebook
+jupyterlab
+
+# data
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+joblib
+statsmodels
+
+# pipe
+pyzmq
+
+# packet
+dpkt
+scapy
+pcapy-ng
+
+# ml packages
+xgboost
+tensorflow[and-cuda]
+
+# visual
+streamlit

@@ -1,0 +1,868 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gaphor xmlns="https://gaphor.org/model" xmlns:Core="https://gaphor.org/modelinglanguage/Core" xmlns:UML="https://gaphor.org/modelinglanguage/UML" version="4" gaphor-version="3.1.0">
+<model>
+<Core:StyleSheet id="58d6989a-66f8-11ec-b4c8-0456e5e540ed">
+<styleSheet>
+<val>diagram {
+ /* line-style: sloppy 0.3; */
+}
+
+controlflow {
+  dash-style: 0;
+}
+</val>
+</styleSheet>
+</Core:StyleSheet>
+<UML:ComponentDiagram id="4aa8796a-d5fc-11f0-8082-34cff60fbd74">
+<name>
+<val>HL arch</val>
+</name>
+<ownedPresentation>
+<reflist>
+<ref refid="6c8920ca-d5fc-11f0-8082-34cff60fbd74"/>
+<ref refid="a238139c-d602-11f0-8082-34cff60fbd74"/>
+<ref refid="aa2ffdee-d602-11f0-8082-34cff60fbd74"/>
+<ref refid="bbe98834-d602-11f0-8082-34cff60fbd74"/>
+<ref refid="caf583f0-d602-11f0-8082-34cff60fbd74"/>
+<ref refid="d5685d9e-d602-11f0-8082-34cff60fbd74"/>
+<ref refid="df37d606-d602-11f0-8082-34cff60fbd74"/>
+<ref refid="e7d4053c-d602-11f0-8082-34cff60fbd74"/>
+<ref refid="f7169500-d602-11f0-8082-34cff60fbd74"/>
+<ref refid="ffd6e276-d602-11f0-8082-34cff60fbd74"/>
+<ref refid="6d74d3b0-d603-11f0-8082-34cff60fbd74"/>
+<ref refid="948a52ea-d603-11f0-8082-34cff60fbd74"/>
+<ref refid="a06b3a52-d603-11f0-8082-34cff60fbd74"/>
+<ref refid="a75825dc-d603-11f0-8082-34cff60fbd74"/>
+<ref refid="ad99de22-d603-11f0-8082-34cff60fbd74"/>
+<ref refid="e5eefe9c-d603-11f0-8082-34cff60fbd74"/>
+<ref refid="4873be1a-d607-11f0-8082-34cff60fbd74"/>
+<ref refid="4bacd1de-d607-11f0-8082-34cff60fbd74"/>
+<ref refid="86eea826-d607-11f0-8082-34cff60fbd74"/>
+<ref refid="bc1beb08-d607-11f0-8082-34cff60fbd74"/>
+</reflist>
+</ownedPresentation>
+</UML:ComponentDiagram>
+<UML:Component id="6c88b5c2-d5fc-11f0-8082-34cff60fbd74">
+<clientDependency>
+<reflist>
+<ref refid="6de3c068-d603-11f0-8082-34cff60fbd74"/>
+</reflist>
+</clientDependency>
+<name>
+<val>Hálózati forgalom</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="6c8920ca-d5fc-11f0-8082-34cff60fbd74"/>
+</reflist>
+</presentation>
+</UML:Component>
+<UML:ComponentItem id="6c8920ca-d5fc-11f0-8082-34cff60fbd74">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 46.78342730223568, 1794.751692157125)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>132.43314539552864</val>
+</width>
+<height>
+<val>101.74861568574988</val>
+</height>
+<diagram>
+<ref refid="4aa8796a-d5fc-11f0-8082-34cff60fbd74"/>
+</diagram>
+<subject>
+<ref refid="6c88b5c2-d5fc-11f0-8082-34cff60fbd74"/>
+</subject>
+</UML:ComponentItem>
+<UML:Component id="a237d24c-d602-11f0-8082-34cff60fbd74">
+<clientDependency>
+<reflist>
+<ref refid="94c7cdfa-d603-11f0-8082-34cff60fbd74"/>
+</reflist>
+</clientDependency>
+<name>
+<val>Hálózati interfész</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="a238139c-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</presentation>
+<supplierDependency>
+<reflist>
+<ref refid="6de3c068-d603-11f0-8082-34cff60fbd74"/>
+</reflist>
+</supplierDependency>
+</UML:Component>
+<UML:ComponentItem id="a238139c-d602-11f0-8082-34cff60fbd74">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 47.183788274973665, 1583.0056921571252)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>131.63242345005267</val>
+</width>
+<height>
+<val>101.74861568574988</val>
+</height>
+<diagram>
+<ref refid="4aa8796a-d5fc-11f0-8082-34cff60fbd74"/>
+</diagram>
+<subject>
+<ref refid="a237d24c-d602-11f0-8082-34cff60fbd74"/>
+</subject>
+</UML:ComponentItem>
+<UML:Component id="aa2fbda2-d602-11f0-8082-34cff60fbd74">
+<clientDependency>
+<reflist>
+<ref refid="b8fcb470-d607-11f0-8082-34cff60fbd74"/>
+<ref refid="bc76de64-d607-11f0-8082-34cff60fbd74"/>
+</reflist>
+</clientDependency>
+<name>
+<val>Előfeldolgozó modul</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="aa2ffdee-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</presentation>
+<supplierDependency>
+<reflist>
+<ref refid="94c7cdfa-d603-11f0-8082-34cff60fbd74"/>
+</reflist>
+</supplierDependency>
+</UML:Component>
+<UML:ComponentItem id="aa2ffdee-d602-11f0-8082-34cff60fbd74">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 42.043844891853894, 1371.2556921571252)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>141.9123102162922</val>
+</width>
+<height>
+<val>101.74861568574988</val>
+</height>
+<diagram>
+<ref refid="4aa8796a-d5fc-11f0-8082-34cff60fbd74"/>
+</diagram>
+<subject>
+<ref refid="aa2fbda2-d602-11f0-8082-34cff60fbd74"/>
+</subject>
+</UML:ComponentItem>
+<UML:Component id="bbe9466c-d602-11f0-8082-34cff60fbd74">
+<clientDependency>
+<reflist>
+<ref refid="a796884a-d603-11f0-8082-34cff60fbd74"/>
+</reflist>
+</clientDependency>
+<name>
+<val>Feature CSV tároló</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="bbe98834-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</presentation>
+<supplierDependency>
+<reflist>
+<ref refid="b8fcb470-d607-11f0-8082-34cff60fbd74"/>
+</reflist>
+</supplierDependency>
+</UML:Component>
+<UML:ComponentItem id="bbe98834-d602-11f0-8082-34cff60fbd74">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 2.842170943040401e-14, 1159.5056921571252)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>131.99999999999994</val>
+</width>
+<height>
+<val>101.74861568574994</val>
+</height>
+<diagram>
+<ref refid="4aa8796a-d5fc-11f0-8082-34cff60fbd74"/>
+</diagram>
+<subject>
+<ref refid="bbe9466c-d602-11f0-8082-34cff60fbd74"/>
+</subject>
+</UML:ComponentItem>
+<UML:Component id="caf53a26-d602-11f0-8082-34cff60fbd74">
+<clientDependency>
+<reflist>
+<ref refid="adda6d2a-d603-11f0-8082-34cff60fbd74"/>
+</reflist>
+</clientDependency>
+<name>
+<val>Modell tanítás</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="caf583f0-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</presentation>
+<supplierDependency>
+<reflist>
+<ref refid="a796884a-d603-11f0-8082-34cff60fbd74"/>
+</reflist>
+</supplierDependency>
+</UML:Component>
+<UML:ComponentItem id="caf583f0-d602-11f0-8082-34cff60fbd74">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 2.842170943040401e-14, 947.755692157125)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>131.99999999999994</val>
+</width>
+<height>
+<val>101.74861568574991</val>
+</height>
+<diagram>
+<ref refid="4aa8796a-d5fc-11f0-8082-34cff60fbd74"/>
+</diagram>
+<subject>
+<ref refid="caf53a26-d602-11f0-8082-34cff60fbd74"/>
+</subject>
+</UML:ComponentItem>
+<UML:Component id="d5681c76-d602-11f0-8082-34cff60fbd74">
+<clientDependency>
+<reflist>
+<ref refid="4c01d1e8-d607-11f0-8082-34cff60fbd74"/>
+</reflist>
+</clientDependency>
+<name>
+<val>Modell tároló</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="d5685d9e-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</presentation>
+<supplierDependency>
+<reflist>
+<ref refid="adda6d2a-d603-11f0-8082-34cff60fbd74"/>
+</reflist>
+</supplierDependency>
+</UML:Component>
+<UML:ComponentItem id="d5685d9e-d602-11f0-8082-34cff60fbd74">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, -1.1368683772161603e-13, 635.225692157125)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>132.00000000000023</val>
+</width>
+<height>
+<val>101.74861568574997</val>
+</height>
+<diagram>
+<ref refid="4aa8796a-d5fc-11f0-8082-34cff60fbd74"/>
+</diagram>
+<subject>
+<ref refid="d5681c76-d602-11f0-8082-34cff60fbd74"/>
+</subject>
+</UML:ComponentItem>
+<UML:Component id="df3793b2-d602-11f0-8082-34cff60fbd74">
+<clientDependency>
+<reflist>
+<ref refid="48d31f4a-d607-11f0-8082-34cff60fbd74"/>
+</reflist>
+</clientDependency>
+<name>
+<val>ZMQ csatorna</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="df37d606-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</presentation>
+<supplierDependency>
+<reflist>
+<ref refid="bc76de64-d607-11f0-8082-34cff60fbd74"/>
+</reflist>
+</supplierDependency>
+</UML:Component>
+<UML:ComponentItem id="df37d606-d602-11f0-8082-34cff60fbd74">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 93.99999999999986, 773.0256921571251)</val>
+</matrix>
+<top-left>
+<val>(-4.547473508864641e-13, 0.0)</val>
+</top-left>
+<width>
+<val>132.00000000000028</val>
+</width>
+<height>
+<val>101.74861568574988</val>
+</height>
+<diagram>
+<ref refid="4aa8796a-d5fc-11f0-8082-34cff60fbd74"/>
+</diagram>
+<subject>
+<ref refid="df3793b2-d602-11f0-8082-34cff60fbd74"/>
+</subject>
+</UML:ComponentItem>
+<UML:Component id="e7d3bf64-d602-11f0-8082-34cff60fbd74">
+<clientDependency>
+<reflist>
+<ref refid="870f3fa0-d607-11f0-8082-34cff60fbd74"/>
+</reflist>
+</clientDependency>
+<name>
+<val>Kiértékelő modul</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="e7d4053c-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</presentation>
+<supplierDependency>
+<reflist>
+<ref refid="48d31f4a-d607-11f0-8082-34cff60fbd74"/>
+<ref refid="4c01d1e8-d607-11f0-8082-34cff60fbd74"/>
+</reflist>
+</supplierDependency>
+</UML:Component>
+<UML:ComponentItem id="e7d4053c-d602-11f0-8082-34cff60fbd74">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 46.99999999999994, 423.5256921571251)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>132.0000000000001</val>
+</width>
+<height>
+<val>101.74861568574997</val>
+</height>
+<diagram>
+<ref refid="4aa8796a-d5fc-11f0-8082-34cff60fbd74"/>
+</diagram>
+<subject>
+<ref refid="e7d3bf64-d602-11f0-8082-34cff60fbd74"/>
+</subject>
+</UML:ComponentItem>
+<UML:Component id="f71653c4-d602-11f0-8082-34cff60fbd74">
+<clientDependency>
+<reflist>
+<ref refid="e63366a4-d603-11f0-8082-34cff60fbd74"/>
+</reflist>
+</clientDependency>
+<name>
+<val>Predikció tároló</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="f7169500-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</presentation>
+<supplierDependency>
+<reflist>
+<ref refid="870f3fa0-d607-11f0-8082-34cff60fbd74"/>
+</reflist>
+</supplierDependency>
+</UML:Component>
+<UML:ComponentItem id="f7169500-d602-11f0-8082-34cff60fbd74">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 46.999999999999886, 211.725692157125)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>132.00000000000023</val>
+</width>
+<height>
+<val>101.74861568574983</val>
+</height>
+<diagram>
+<ref refid="4aa8796a-d5fc-11f0-8082-34cff60fbd74"/>
+</diagram>
+<subject>
+<ref refid="f71653c4-d602-11f0-8082-34cff60fbd74"/>
+</subject>
+</UML:ComponentItem>
+<UML:Component id="ffd69c4e-d602-11f0-8082-34cff60fbd74">
+<name>
+<val>Dashboard</val>
+</name>
+<presentation>
+<reflist>
+<ref refid="ffd6e276-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</presentation>
+<supplierDependency>
+<reflist>
+<ref refid="e63366a4-d603-11f0-8082-34cff60fbd74"/>
+</reflist>
+</supplierDependency>
+</UML:Component>
+<UML:ComponentItem id="ffd6e276-d602-11f0-8082-34cff60fbd74">
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 46.9999999999998, 0.025692157125135395)</val>
+</matrix>
+<top-left>
+<val>(0.0, 0.0)</val>
+</top-left>
+<width>
+<val>132.0000000000004</val>
+</width>
+<height>
+<val>101.74861568574991</val>
+</height>
+<diagram>
+<ref refid="4aa8796a-d5fc-11f0-8082-34cff60fbd74"/>
+</diagram>
+<subject>
+<ref refid="ffd69c4e-d602-11f0-8082-34cff60fbd74"/>
+</subject>
+</UML:ComponentItem>
+<UML:DependencyItem id="6d74d3b0-d603-11f0-8082-34cff60fbd74">
+<diagram>
+<ref refid="4aa8796a-d5fc-11f0-8082-34cff60fbd74"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="6de3c068-d603-11f0-8082-34cff60fbd74"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 612.8906249999999, 253.1920255534704)</val>
+</matrix>
+<points>
+<val>[(-500.29343627960765, 1431.5622822894047), (-499.8906249999999, 1541.5596666036547)]</val>
+</points>
+<head-connection>
+<ref refid="a238139c-d602-11f0-8082-34cff60fbd74"/>
+</head-connection>
+<tail-connection>
+<ref refid="6c8920ca-d5fc-11f0-8082-34cff60fbd74"/>
+</tail-connection>
+</UML:DependencyItem>
+<UML:Dependency id="6de3c068-d603-11f0-8082-34cff60fbd74">
+<client>
+<reflist>
+<ref refid="6c88b5c2-d5fc-11f0-8082-34cff60fbd74"/>
+</reflist>
+</client>
+<presentation>
+<reflist>
+<ref refid="6d74d3b0-d603-11f0-8082-34cff60fbd74"/>
+</reflist>
+</presentation>
+<supplier>
+<reflist>
+<ref refid="a237d24c-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</supplier>
+</UML:Dependency>
+<UML:DependencyItem id="948a52ea-d603-11f0-8082-34cff60fbd74">
+<diagram>
+<ref refid="4aa8796a-d5fc-11f0-8082-34cff60fbd74"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="94c7cdfa-d603-11f0-8082-34cff60fbd74"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 578.16015625, 306.125)</val>
+</matrix>
+<points>
+<val>[(-464.7069148899466, 1166.879307842875), (-465.16015625, 1276.8806921571252)]</val>
+</points>
+<head-connection>
+<ref refid="aa2ffdee-d602-11f0-8082-34cff60fbd74"/>
+</head-connection>
+<tail-connection>
+<ref refid="a238139c-d602-11f0-8082-34cff60fbd74"/>
+</tail-connection>
+</UML:DependencyItem>
+<UML:Dependency id="94c7cdfa-d603-11f0-8082-34cff60fbd74">
+<client>
+<reflist>
+<ref refid="a237d24c-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</client>
+<presentation>
+<reflist>
+<ref refid="948a52ea-d603-11f0-8082-34cff60fbd74"/>
+</reflist>
+</presentation>
+<supplier>
+<reflist>
+<ref refid="aa2fbda2-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</supplier>
+</UML:Dependency>
+<UML:DependencyItem id="a06b3a52-d603-11f0-8082-34cff60fbd74">
+<diagram>
+<ref refid="4aa8796a-d5fc-11f0-8082-34cff60fbd74"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="b8fcb470-d607-11f0-8082-34cff60fbd74"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 1760.5694866415881, 334.3575153115354)</val>
+</matrix>
+<points>
+<val>[(-1683.311486641588, 926.8967925313398), (-1658.8229600156928, 1036.8981768455897)]</val>
+</points>
+<head-connection>
+<ref refid="bbe98834-d602-11f0-8082-34cff60fbd74"/>
+</head-connection>
+<tail-connection>
+<ref refid="aa2ffdee-d602-11f0-8082-34cff60fbd74"/>
+</tail-connection>
+</UML:DependencyItem>
+<UML:DependencyItem id="a75825dc-d603-11f0-8082-34cff60fbd74">
+<diagram>
+<ref refid="4aa8796a-d5fc-11f0-8082-34cff60fbd74"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="a796884a-d603-11f0-8082-34cff60fbd74"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 2085.186796211902, 208.8770465615355)</val>
+</matrix>
+<points>
+<val>[(-2019.1867962119022, 840.6272612813394), (-2019.1867962119022, 950.6286455955897)]</val>
+</points>
+<head-connection>
+<ref refid="caf583f0-d602-11f0-8082-34cff60fbd74"/>
+</head-connection>
+<tail-connection>
+<ref refid="bbe98834-d602-11f0-8082-34cff60fbd74"/>
+</tail-connection>
+</UML:DependencyItem>
+<UML:Dependency id="a796884a-d603-11f0-8082-34cff60fbd74">
+<client>
+<reflist>
+<ref refid="bbe9466c-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</client>
+<presentation>
+<reflist>
+<ref refid="a75825dc-d603-11f0-8082-34cff60fbd74"/>
+</reflist>
+</presentation>
+<supplier>
+<reflist>
+<ref refid="caf53a26-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</supplier>
+</UML:Dependency>
+<UML:DependencyItem id="ad99de22-d603-11f0-8082-34cff60fbd74">
+<diagram>
+<ref refid="4aa8796a-d5fc-11f0-8082-34cff60fbd74"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="adda6d2a-d603-11f0-8082-34cff60fbd74"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 2327.4318749982694, 175.6895398683356)</val>
+</matrix>
+<points>
+<val>[(-2261.4318749982694, 561.2847679745394), (-2261.4318749982694, 772.0661522887895)]</val>
+</points>
+<head-connection>
+<ref refid="d5685d9e-d602-11f0-8082-34cff60fbd74"/>
+</head-connection>
+<tail-connection>
+<ref refid="caf583f0-d602-11f0-8082-34cff60fbd74"/>
+</tail-connection>
+</UML:DependencyItem>
+<UML:Dependency id="adda6d2a-d603-11f0-8082-34cff60fbd74">
+<client>
+<reflist>
+<ref refid="caf53a26-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</client>
+<presentation>
+<reflist>
+<ref refid="ad99de22-d603-11f0-8082-34cff60fbd74"/>
+</reflist>
+</presentation>
+<supplier>
+<reflist>
+<ref refid="d5681c76-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</supplier>
+</UML:Dependency>
+<UML:DependencyItem id="e5eefe9c-d603-11f0-8082-34cff60fbd74">
+<diagram>
+<ref refid="4aa8796a-d5fc-11f0-8082-34cff60fbd74"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="e63366a4-d603-11f0-8082-34cff60fbd74"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 2883.4018343701787, 434.35213178469803)</val>
+</matrix>
+<points>
+<val>[(-2770.4018343701787, -332.577823941823), (-2770.4018343701787, -222.62643962757303)]</val>
+</points>
+<head-connection>
+<ref refid="ffd6e276-d602-11f0-8082-34cff60fbd74"/>
+</head-connection>
+<tail-connection>
+<ref refid="f7169500-d602-11f0-8082-34cff60fbd74"/>
+</tail-connection>
+</UML:DependencyItem>
+<UML:Dependency id="e63366a4-d603-11f0-8082-34cff60fbd74">
+<client>
+<reflist>
+<ref refid="f71653c4-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</client>
+<presentation>
+<reflist>
+<ref refid="e5eefe9c-d603-11f0-8082-34cff60fbd74"/>
+</reflist>
+</presentation>
+<supplier>
+<reflist>
+<ref refid="ffd69c4e-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</supplier>
+</UML:Dependency>
+<UML:DependencyItem id="4873be1a-d607-11f0-8082-34cff60fbd74">
+<diagram>
+<ref refid="4aa8796a-d5fc-11f0-8082-34cff60fbd74"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="48d31f4a-d607-11f0-8082-34cff60fbd74"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, -338.63019724396474, 767.3633213109966)</val>
+</matrix>
+<points>
+<val>[(460.4101972439647, -242.08901346812158), (479.63019724396474, -132.06332131099668), (493.538221010487, 5.6623708461285105)]</val>
+</points>
+<head-connection>
+<ref refid="e7d4053c-d602-11f0-8082-34cff60fbd74"/>
+</head-connection>
+<tail-connection>
+<ref refid="df37d606-d602-11f0-8082-34cff60fbd74"/>
+</tail-connection>
+</UML:DependencyItem>
+<UML:Dependency id="48d31f4a-d607-11f0-8082-34cff60fbd74">
+<client>
+<reflist>
+<ref refid="df3793b2-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</client>
+<presentation>
+<reflist>
+<ref refid="4873be1a-d607-11f0-8082-34cff60fbd74"/>
+</reflist>
+</presentation>
+<supplier>
+<reflist>
+<ref refid="e7d3bf64-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</supplier>
+</UML:Dependency>
+<UML:DependencyItem id="4bacd1de-d607-11f0-8082-34cff60fbd74">
+<diagram>
+<ref refid="4aa8796a-d5fc-11f0-8082-34cff60fbd74"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="4c01d1e8-d607-11f0-8082-34cff60fbd74"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, -150.38238558847763, 459.639009567875)</val>
+</matrix>
+<points>
+<val>[(252.12238558847764, 65.63529827500005), (227.62938558847765, 175.58668258924996)]</val>
+</points>
+<head-connection>
+<ref refid="e7d4053c-d602-11f0-8082-34cff60fbd74"/>
+</head-connection>
+<tail-connection>
+<ref refid="d5685d9e-d602-11f0-8082-34cff60fbd74"/>
+</tail-connection>
+</UML:DependencyItem>
+<UML:Dependency id="4c01d1e8-d607-11f0-8082-34cff60fbd74">
+<client>
+<reflist>
+<ref refid="d5681c76-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</client>
+<presentation>
+<reflist>
+<ref refid="4bacd1de-d607-11f0-8082-34cff60fbd74"/>
+</reflist>
+</presentation>
+<supplier>
+<reflist>
+<ref refid="e7d3bf64-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</supplier>
+</UML:Dependency>
+<UML:DependencyItem id="86eea826-d607-11f0-8082-34cff60fbd74">
+<diagram>
+<ref refid="4aa8796a-d5fc-11f0-8082-34cff60fbd74"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="870f3fa0-d607-11f0-8082-34cff60fbd74"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, 71.41788839194214, 610.857452138172)</val>
+</matrix>
+<points>
+<val>[(41.58211160805786, -297.3831442952972), (41.58211160805786, -187.3317599810469)]</val>
+</points>
+<head-connection>
+<ref refid="f7169500-d602-11f0-8082-34cff60fbd74"/>
+</head-connection>
+<tail-connection>
+<ref refid="e7d4053c-d602-11f0-8082-34cff60fbd74"/>
+</tail-connection>
+</UML:DependencyItem>
+<UML:Dependency id="870f3fa0-d607-11f0-8082-34cff60fbd74">
+<client>
+<reflist>
+<ref refid="e7d3bf64-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</client>
+<presentation>
+<reflist>
+<ref refid="86eea826-d607-11f0-8082-34cff60fbd74"/>
+</reflist>
+</presentation>
+<supplier>
+<reflist>
+<ref refid="f71653c4-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</supplier>
+</UML:Dependency>
+<UML:Dependency id="b8fcb470-d607-11f0-8082-34cff60fbd74">
+<client>
+<reflist>
+<ref refid="aa2fbda2-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</client>
+<presentation>
+<reflist>
+<ref refid="a06b3a52-d603-11f0-8082-34cff60fbd74"/>
+</reflist>
+</presentation>
+<supplier>
+<reflist>
+<ref refid="bbe9466c-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</supplier>
+</UML:Dependency>
+<UML:DependencyItem id="bc1beb08-d607-11f0-8082-34cff60fbd74">
+<diagram>
+<ref refid="4aa8796a-d5fc-11f0-8082-34cff60fbd74"/>
+</diagram>
+<horizontal>
+<val>False</val>
+</horizontal>
+<orthogonal>
+<val>False</val>
+</orthogonal>
+<subject>
+<ref refid="bc76de64-d607-11f0-8082-34cff60fbd74"/>
+</subject>
+<matrix>
+<val>(1.0, 0.0, 0.0, 1.0, -796.4862426876314, 647.8243722433779)</val>
+</matrix>
+<points>
+<val>[(956.4862426876314, 226.94993559949717), (956.4862426876314, 349.80562775662213), (956.4862426876314, 650.4256277566221), (928.7307671136642, 723.4313199137473)]</val>
+</points>
+<head-connection>
+<ref refid="df37d606-d602-11f0-8082-34cff60fbd74"/>
+</head-connection>
+<tail-connection>
+<ref refid="aa2ffdee-d602-11f0-8082-34cff60fbd74"/>
+</tail-connection>
+</UML:DependencyItem>
+<UML:Dependency id="bc76de64-d607-11f0-8082-34cff60fbd74">
+<client>
+<reflist>
+<ref refid="aa2fbda2-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</client>
+<presentation>
+<reflist>
+<ref refid="bc1beb08-d607-11f0-8082-34cff60fbd74"/>
+</reflist>
+</presentation>
+<supplier>
+<reflist>
+<ref refid="df3793b2-d602-11f0-8082-34cff60fbd74"/>
+</reflist>
+</supplier>
+</UML:Dependency>
+</model>
+</gaphor>
